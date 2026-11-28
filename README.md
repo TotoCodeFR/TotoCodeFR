@@ -31,7 +31,6 @@ My other links:
 - [Twitter](https://x.com/TotoCodeFR)
 - [Discord](https://discord.com/users/817758821312495627)
 - [Website](https://totocodefr.github.io)
-- [YouTube](https://www.youtube.com/@TotoCode)
-- [LinkedIn](#)
+- [YouTube](https://www.youtube.com/@TotoCodeFR)
 
 _PS: please don't email me for work proposals, I won't reply or accept them._
