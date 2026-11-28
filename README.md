@@ -1,38 +1,37 @@
 # Hey there, I'm Toto!
 
-I'm a full-stack developer with a focus on TypeScript, Node.js, React, and Luau. I design and build desktop applications, backend systems, and developer tools.
+I build software and experiment with stuff.
 
-![Toto's GitHub Stats](https://ghstats.dev/api/card?username=TotoCodeFR&border_radius=12&size=compact)
+## Currently working on
 
-<!-- thanks to RiskyMH for the Github repo icon :) -->
+- **[Spline](https://github.com/getspline/spline):** An open-source, self-hostable workspace application that brings links to different applications together to reduce context switching.
 
-## Current Projects
+## Projects
 
-- **Spawnpad:** A Roblox game launcher and social experience. Includes game discovery and will include parties, music integration, and an SDK for developers. [<kbd><img src="https://favicool.com/api/icon?domain=roblox.com&sz=128" height="14" width="14"></kbd>](https://www.roblox.com/games/102995663268405/Spawnpad "Roblox Game")
-- **Nuit:** A free, multi-purpose, open source Discord bot, now discontinued. [<kbd><img src="https://github.githubassets.com/favicons/favicon-dark.svg" height="14" width="14"></kbd>](https://github.com/Nuit-Bot/ "GitHub Org")
+- **[Spline](https://github.com/getspline/spline):** My workspace application.
+- **Rivet:** My Roblox development toolkit, yet to be released.
+- **Spawnpad:** A Roblox game launcher and social experience. Discontinued.
 
-## Tech Stack
+## Tech stack
 
 - **Languages:** TypeScript, JavaScript, Luau
 - **Frontend:** React, HTML, CSS
-- **Backend:** Node.js, API Design, Server Architecture
+- **Backend:** Node.js
 - **Desktop:** Electron
 - **Databases:** PostgreSQL, SQLite
 - **Tools:** Git, npm, pnpm, bun
 
-## Interests
+## Elsewhere
 
-- Developer tools
-- Desktop applications
-- Backend systems
-- Polished user experiences
-- Open source frameworks and libraries
+I mostly respond on Discord.
 
-## Contact
+My other links:
 
-I mostly respond on Discord, so contact me there.
-
+- [GitHub](https://github.com/TotoCodeFR)
 - [Twitter](https://x.com/TotoCodeFR)
 - [Discord](https://discord.com/users/817758821312495627)
+- [Website](https://totocodefr.github.io)
+- [YouTube](https://www.youtube.com/@TotoCode)
+- [LinkedIn](#)
 
-_PS: please don't email me for any work proposals, I won't reply nor accept them._
+_PS: please don't email me for work proposals, I won't reply or accept them._
